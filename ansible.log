@@ -1,0 +1,72 @@
+2025-06-27 19:56:21,085 p=253489 u=lucas n=ansible INFO| PLAY [Простой плейбук для веб-сервера на Debian] ****************************************************************
+2025-06-27 19:56:21,103 p=253489 u=lucas n=ansible INFO| TASK [Gathering Facts] ******************************************************************************************
+2025-06-27 19:56:21,388 p=253489 u=lucas n=ansible INFO| fatal: [172.16.103.128]: FAILED! => {"msg": "Missing sudo password"}
+2025-06-27 19:56:21,389 p=253489 u=lucas n=ansible INFO| PLAY RECAP ******************************************************************************************************
+2025-06-27 19:56:21,389 p=253489 u=lucas n=ansible INFO| 172.16.103.128             : ok=0    changed=0    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+2025-06-27 20:05:23,091 p=258021 u=lucas n=ansible ERROR| ERROR! Unable to execute the command "vi /home/lucas/.ansible/tmp/ansible-local-25802150o51kim/tmpk_mlkn5i.yml": [Errno 2] No such file or directory: 'vi'
+2025-06-27 20:08:02,619 p=259179 u=lucas n=ansible ERROR| ERROR! Unable to execute the command "vi /home/lucas/.ansible/tmp/ansible-local-259179ritbufn0/tmpodovrw8q.yml": [Errno 2] No such file or directory: 'vi'
+2025-06-27 20:08:10,267 p=259407 u=lucas n=ansible ERROR| ERROR! Unable to execute the command "vi /home/lucas/.ansible/tmp/ansible-local-25940748os6szs/tmpme9gk2ez.yml": [Errno 2] No such file or directory: 'vi'
+2025-06-27 20:25:29,199 p=262959 u=lucas n=ansible ERROR| ERROR! vault.yml exists, please use 'edit' instead
+2025-06-27 20:25:36,443 p=267317 u=lucas n=ansible ERROR| ERROR! vault.yml exists, please use 'edit' instead
+2025-06-27 20:26:59,985 p=267430 u=lucas n=ansible ERROR|  [ERROR]: User interrupted execution
+
+2025-06-27 20:31:02,695 p=271771 u=lucas n=ansiblelint.__main__ WARNING| Project directory /.ansible cannot be used for caching as it is not writable.
+2025-06-27 20:31:04,652 p=271807 u=lucas n=ansible INFO| ansible-playbook [core 2.18.6]
+  config file = /home/lucas/ansible-project/ansible.cfg
+  configured module search path = ['/home/lucas/ansible-project/.ansible/modules', '/home/lucas/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /home/lucas/.local/share/nvim/mason/packages/ansible-lint/venv/lib/python3.13/site-packages/ansible
+  ansible collection location = /home/lucas/ansible-project/.ansible/collections:/home/lucas/.ansible/collections:/usr/share/ansible/collections:/usr/lib/python3.13/site-packages:/home/lucas/.local/share/nvim/mason/packages/ansible-lint/venv/lib/python3.13/site-packages
+  executable location = /home/lucas/.local/share/nvim/mason/packages/ansible-lint/venv/bin/ansible-playbook
+  python version = 3.13.3 (main, Apr  9 2025, 07:44:25) [GCC 14.2.1 20250207] (/home/lucas/.local/share/nvim/mason/packages/ansible-lint/venv/bin/python)
+  jinja version = 3.1.6
+  libyaml = True
+2025-06-27 20:31:04,652 p=271807 u=lucas n=ansible INFO| Using /home/lucas/ansible-project/ansible.cfg as config file
+2025-06-27 20:31:04,968 p=271807 u=lucas n=ansible INFO| 1 plays in playbook.yml
+2025-06-27 20:31:04,970 p=271807 u=lucas n=ansible INFO| playbook: playbook.yml
+2025-06-27 20:31:06,300 p=271809 u=lucas n=ansible INFO| {
+    "ansible.builtin.runas": "Run As user",
+    "ansible.builtin.su": "Substitute User",
+    "ansible.builtin.sudo": "Substitute User DO",
+    "ansible.netcommon.enable": "Switch to elevated permissions on a network device",
+    "community.general.doas": "Do As user",
+    "community.general.dzdo": "Centrify's Direct Authorize",
+    "community.general.ksu": "Kerberos substitute user",
+    "community.general.machinectl": "Systemd's machinectl privilege escalation",
+    "community.general.pbrun": "PowerBroker run",
+    "community.general.pfexec": "profile based execution",
+    "community.general.pmrun": "Privilege Manager run",
+    "community.general.run0": "Systemd's run0",
+    "community.general.sesu": "CA Privileged Access Manager",
+    "community.general.sudosu": "Run tasks using sudo su -",
+    "containers.podman.podman_unshare": "Run tasks using podman unshare"
+}
+2025-06-27 20:32:32,254 p=272481 u=lucas n=ansiblelint.__main__ WARNING| Project directory /.ansible cannot be used for caching as it is not writable.
+2025-06-27 20:32:33,693 p=272513 u=lucas n=ansible INFO| ansible-playbook [core 2.18.6]
+  config file = /home/lucas/ansible-project/ansible.cfg
+  configured module search path = ['/home/lucas/ansible-project/.ansible/modules', '/home/lucas/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /home/lucas/.local/share/nvim/mason/packages/ansible-lint/venv/lib/python3.13/site-packages/ansible
+  ansible collection location = /home/lucas/ansible-project/.ansible/collections:/home/lucas/.ansible/collections:/usr/share/ansible/collections:/usr/lib/python3.13/site-packages:/home/lucas/.local/share/nvim/mason/packages/ansible-lint/venv/lib/python3.13/site-packages
+  executable location = /home/lucas/.local/share/nvim/mason/packages/ansible-lint/venv/bin/ansible-playbook
+  python version = 3.13.3 (main, Apr  9 2025, 07:44:25) [GCC 14.2.1 20250207] (/home/lucas/.local/share/nvim/mason/packages/ansible-lint/venv/bin/python)
+  jinja version = 3.1.6
+  libyaml = True
+2025-06-27 20:32:33,693 p=272513 u=lucas n=ansible INFO| Using /home/lucas/ansible-project/ansible.cfg as config file
+2025-06-27 20:32:33,892 p=272513 u=lucas n=ansible INFO| 1 plays in playbook.yml
+2025-06-27 20:32:33,893 p=272513 u=lucas n=ansible ERROR| ERROR! Attempting to decrypt but no vault secrets found
+2025-06-27 20:32:58,476 p=272782 u=lucas n=ansible ERROR| ERROR! Attempting to decrypt but no vault secrets found
+2025-06-27 20:34:24,937 p=274118 u=lucas n=ansible INFO| PLAY [Простой плейбук для веб-сервера на Debian] **************************************************
+2025-06-27 20:34:24,959 p=274118 u=lucas n=ansible INFO| TASK [Gathering Facts] ****************************************************************************
+2025-06-27 20:34:25,571 p=274118 u=lucas n=ansible INFO| fatal: [172.16.103.128]: FAILED! => {"msg": "Missing sudo password"}
+2025-06-27 20:34:25,572 p=274118 u=lucas n=ansible INFO| PLAY RECAP ****************************************************************************************
+2025-06-27 20:34:25,572 p=274118 u=lucas n=ansible INFO| 172.16.103.128             : ok=0    changed=0    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+2025-06-27 20:37:38,354 p=276382 u=lucas n=ansible INFO| PLAY [Простой плейбук для веб-сервера на Debian] **************************************************
+2025-06-27 20:37:38,373 p=276382 u=lucas n=ansible INFO| TASK [Gathering Facts] ****************************************************************************
+2025-06-27 20:37:39,721 p=276382 u=lucas n=ansible INFO| ok: [172.16.103.128]
+2025-06-27 20:37:39,737 p=276382 u=lucas n=ansible INFO| TASK [Обновить кэш пакетов] ***********************************************************************
+2025-06-27 20:37:41,488 p=276382 u=lucas n=ansible INFO| ok: [172.16.103.128]
+2025-06-27 20:37:41,502 p=276382 u=lucas n=ansible INFO| TASK [Установить htop] ****************************************************************************
+2025-06-27 20:37:42,400 p=276382 u=lucas n=ansible INFO| ok: [172.16.103.128]
+2025-06-27 20:37:42,418 p=276382 u=lucas n=ansible INFO| TASK [Создать тестовый файл] **********************************************************************
+2025-06-27 20:37:42,832 p=276382 u=lucas n=ansible INFO| changed: [172.16.103.128]
+2025-06-27 20:37:42,833 p=276382 u=lucas n=ansible INFO| PLAY RECAP ****************************************************************************************
+2025-06-27 20:37:42,834 p=276382 u=lucas n=ansible INFO| 172.16.103.128             : ok=4    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
